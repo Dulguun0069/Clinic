@@ -1,0 +1,206 @@
+{
+  "mn": {
+    "nav": {
+      "home": "Нүүр",
+      "doctors": "Эмч нар",
+      "services": "Үйлчилгээ",
+      "gallery": "Зургийн цомог",
+      "contact": "Холбоо барих",
+      "book": "Цаг захиалах"
+    },
+    "hero": {
+      "title": "Дөк Шүдний Эмнэлэг",
+      "subtitle": "Таны инээмсэглэлийг илүү гэрэлтүүлэх мэргэжлийн шүдний эмнэлэг",
+      "bookButton": "Цаг захиалах",
+      "servicesButton": "Үйлчилгээг харах"
+    },
+    "about": {
+      "title": "Манай эмнэлэгийн тухай",
+      "description": "Бид орчин үеийн тоног төхөөрөмжөөр тоноглогдсон, туршлагатай эмч нарын багтай, тав тухтай орчинд өндөр чанартай шүдний эмчилгээ үзүүлдэг.",
+      "features": [
+        "Орчин үеийн тоног төхөөрөмж",
+        "Туршлагатай эмч нар",
+        "Тав тухтай орчин",
+        "Өндөр чанартай үйлчилгээ"
+      ],
+      "contactButton": "Холбоо барих"
+    },
+    "services": {
+      "title": "Манай үйлчилгээ",
+      "subtitle": "Таны амны хөндийн эрүүл мэндэд зориулсан иж бүрэн үйлчилгээ",
+      "viewAllButton": "Бүх үйлчилгээг харах",
+      "pageTitle": "Үйлчилгээ",
+      "pageDescription": "Бид таньд зориулсан төрөл бүрийн үйлчилгээ үзүүлж байна.",
+      "insuranceTitle": "Даатгалын байгууллагууд",
+      "insuranceDescription": "Бид дараах даатгалын байгууллагуудтай хамтран ажилладаг."
+    },
+    "doctors": {
+      "title": "Манай эмч нар",
+      "subtitle": "Мэргэжлийн өндөр ур чадвартай эмч нар",
+      "viewAllButton": "Бүх эмч нарыг харах",
+      "pageTitle": "Эмч нар",
+      "pageDescription": "Манай мэргэжлийн баг таны инээмсэглэлийг хамгаална.",
+      "joinTitle": "Манай багт нэгдээрэй",
+      "joinDescription": "Бид үргэлж чадварлаг мэргэжилтнүүдийг хайж байдаг. Хэрэв та манай багт нэгдэхийг хүсвэл бидэнтэй холбоо барина уу.",
+      "joinButton": "Анкет илгээх"
+    },
+    "gallery": {
+      "title": "Зургийн цомог",
+      "description": "Манай эмнэлгийн орчин, тоног төхөөрөмж болон үйлчлүүлэгчдийн инээмсэглэл",
+      "testimonialsTitle": "Үйлчлүүлэгчдийн сэтгэгдэл",
+      "testimonialsDescription": "Манай үйлчлүүлэгчдийн үнэлгээ, сэтгэгдлийг уншаарай."
+    },
+    "contact": {
+      "title": "Холбоо барих",
+      "description": "Асуух зүйл байвал бидэнтэй холбогдоно уу.",
+      "infoTitle": "Холбоо барих мэдээлэл",
+      "infoDescription": "Та доорх мэдээллээр бидэнтэй холбоо барьж болно.",
+      "phoneTitle": "Утас",
+      "phone": "+976 9911-2233",
+      "emailTitle": "И-мэйл",
+      "email": "info@duksclinic.mn",
+      "addressTitle": "Хаяг",
+      "address": "Улаанбаатар хот, Сүхбаатар дүүрэг, 1-р хороо",
+      "hoursTitle": "Ажлын цаг",
+      "hours": "Даваа–Баасан: 09:00–18:00 / Бямба: 10:00–15:00",
+      "formTitle": "Бидэнд мессеж илгээх"
+    },
+    "appointment": {
+      "title": "Цаг захиалах",
+      "description": "Онлайн захиалгаар хурдан, амархан цаг авна уу.",
+      "formTitle": "Захиалгын мэдээлэл",
+      "successTitle": "Амжилттай!",
+      "successMessage": "Таны захиалга амжилттай бүртгэгдлээ. Бид удахгүй холбогдоно.",
+      "newAppointment": "Дахин захиалах",
+      "nameLabel": "Нэр",
+      "emailLabel": "И-мэйл",
+      "phoneLabel": "Утас",
+      "serviceLabel": "Үйлчилгээ",
+      "selectService": "Үйлчилгээг сонгоно уу",
+      "services": {
+        "general": "Ерөнхий үзлэг",
+        "cosmetic": "Гоо сайхны эмчилгээ",
+        "orthodontics": "Шүдний гажиг засал",
+        "pediatric": "Хүүхдийн шүдний эмчилгээ",
+        "surgery": "Мэс ажилбар"
+      },
+      "dateLabel": "Өдөр",
+      "timeLabel": "Цаг",
+      "messageLabel": "Мессеж",
+      "submitting": "Илгээж байна...",
+      "submitButton": "Захиалах"
+    },
+    "cta": {
+      "title": "Таны инээмсэглэлийг сайжруулахад бэлэн үү?",
+      "description": "Өнөөдөр цаг захиалаад мэргэжлийн багтай уулзаарай.",
+      "button": "Одоо захиалах"
+    },
+    "footer": {
+      "rights": "",
+      "privacy": "Нууцлалын бодлого",
+      "terms": "Үйлчилгээний нөхцөл"
+    }
+  },
+  "en": {
+    "nav": {
+      "home": "Home",
+      "doctors": "Our Doctors",
+      "services": "Services",
+      "gallery": "Gallery",
+      "contact": "Contact",
+      "book": "Book Appointment"
+    },
+    "hero": {
+      "title": "Duk's Dental Clinic",
+      "subtitle": "Professional dental clinic to make your smile brighter",
+      "bookButton": "Book Appointment",
+      "servicesButton": "View Services"
+    },
+    "about": {
+      "title": "About Us",
+      "description": "We provide high-quality dental care with modern equipment, experienced dentists, and a comfortable environment.",
+      "features": [
+        "Modern equipment",
+        "Experienced dentists",
+        "Comfortable environment",
+        "High-quality service"
+      ],
+      "contactButton": "Contact Us"
+    },
+    "services": {
+      "title": "Our Services",
+      "subtitle": "Comprehensive dental care for your oral health",
+      "viewAllButton": "View All Services",
+      "pageTitle": "Services",
+      "pageDescription": "We offer a wide range of services tailored to your needs.",
+      "insuranceTitle": "Insurance Partners",
+      "insuranceDescription": "We work with the following insurance companies."
+    },
+    "doctors": {
+      "title": "Our Doctors",
+      "subtitle": "Highly skilled professional dentists",
+      "viewAllButton": "View All Doctors",
+      "pageTitle": "Doctors",
+      "pageDescription": "Our professional team keeps your smile healthy.",
+      "joinTitle": "Join Our Team",
+      "joinDescription": "We are always looking for talented professionals. Contact us if you'd like to join.",
+      "joinButton": "Send Resume"
+    },
+    "gallery": {
+      "title": "Gallery",
+      "description": "Our clinic environment, equipment, and patient smiles",
+      "testimonialsTitle": "Patient Testimonials",
+      "testimonialsDescription": "Read reviews and feedback from our patients."
+    },
+    "contact": {
+      "title": "Contact Us",
+      "description": "If you have any questions, please get in touch.",
+      "infoTitle": "Contact Information",
+      "infoDescription": "You can reach us using the details below.",
+      "phoneTitle": "Phone",
+      "phone": "+976 9911-2233",
+      "emailTitle": "Email",
+      "email": "info@duksclinic.mn",
+      "addressTitle": "Address",
+      "address": "Ulaanbaatar, Sukhbaatar District, 1st Khoroo",
+      "hoursTitle": "Working Hours",
+      "hours": "Mon–Fri: 09:00–18:00 / Sat: 10:00–15:00",
+      "formTitle": "Send us a message"
+    },
+    "appointment": {
+      "title": "Book Appointment",
+      "description": "Book quickly and easily online.",
+      "formTitle": "Appointment Details",
+      "successTitle": "Success!",
+      "successMessage": "Your appointment was booked successfully. We'll contact you soon.",
+      "newAppointment": "Book Again",
+      "nameLabel": "Name",
+      "emailLabel": "Email",
+      "phoneLabel": "Phone",
+      "serviceLabel": "Service",
+      "selectService": "Select a service",
+      "services": {
+        "general": "General Checkup",
+        "cosmetic": "Cosmetic Dentistry",
+        "orthodontics": "Orthodontics",
+        "pediatric": "Pediatric Dentistry",
+        "surgery": "Surgery"
+      },
+      "dateLabel": "Date",
+      "timeLabel": "Time",
+      "messageLabel": "Message",
+      "submitting": "Submitting...",
+      "submitButton": "Book Now"
+    },
+    "cta": {
+      "title": "Ready to improve your smile?",
+      "description": "Book an appointment today and meet our professional team.",
+      "button": "Book Now"
+    },
+    "footer": {
+      "rights": "All rights reserved",
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Service"
+    }
+  }
+}

@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "title": "Шүдний брекет",
+    "titleEn": "Dental Braces",
+    "description": "Шүдний гажиг засал, брекет системийн эмчилгээ",
+    "descriptionEn": "Orthodontic treatment with braces system",
+    "image": "/images/services/braces.png",
+    "icon": "BraceIcon"
+  },
+  {
+    "id": 2,
+    "title": "Шүдний зураглал",
+    "titleEn": "Dental Imaging",
+    "description": "3D зураглал, панорам рентген, дижитал шүдний зураг",
+    "descriptionEn": "3D imaging, panoramic X-rays, digital dental scans",
+    "image": "/images/services/imaging.png",
+    "icon": "XRayIcon"
+  },
+  {
+    "id": 3,
+    "title": "Шүдний эмчилгээ",
+    "titleEn": "Dental Treatment",
+    "description": "Шүдний өвчин эмчлэх, цэвэрлэх, хамгаалах үйлчилгээ",
+    "descriptionEn": "Dental treatment, cleaning, and protection services",
+    "image": "/images/services/treatment.png",
+    "icon": "ToothIcon"
+  },
+  {
+    "id": 4,
+    "title": "Шүдний имплант",
+    "titleEn": "Dental Implants",
+    "description": "Шүдний имплант суулгах, сэргээх эмчилгээ",
+    "descriptionEn": "Dental implant placement and restoration",
+    "image": "/images/services/implants.png",
+    "icon": "ImplantIcon"
+  },
+  {
+    "id": 5,
+    "title": "Шүд цайруулах",
+    "titleEn": "Teeth Whitening",
+    "description": "Мэргэжлийн шүд цайруулах үйлчилгээ",
+    "descriptionEn": "Professional teeth whitening services",
+    "image": "/images/services/whitening.png",
+    "icon": "WhiteningIcon"
+  },
+  {
+    "id": 6,
+    "title": "Хүүхдийн шүд",
+    "titleEn": "Pediatric Dentistry",
+    "description": "Хүүхдийн шүдний тусгай эмчилгээ, урьдчилан сэргийлэх үйлчилгээ",
+    "descriptionEn": "Specialized children's dental care and preventive services",
+    "image": "/images/services/pediatric.png",
+    "icon": "ChildIcon"
+  }
+]

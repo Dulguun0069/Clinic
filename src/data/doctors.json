@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "name": "Д. Батбаяр",
+    "title": "Шүдний эмч",
+    "specialization": "Ортодонт",
+    "description": "10 жилийн туршлагатай, шүдний гажиг заслын мэргэжилтэн",
+    "image": "/images/doctors/duk.png"
+  },
+  {
+    "id": 2,
+    "name": "Б. Оюунчимэг",
+    "title": "Шүдний эмч",
+    "specialization": "Имплант",
+    "description": "8 жилийн туршлагатай, имплантын мэргэжилтэн",
+    "image": "/images/doctors/duk.png"
+  },
+  {
+    "id": 3,
+    "name": "Г. Мөнхбат",
+    "title": "Шүдний эмч",
+    "specialization": "Эрүү нүүрний мэс засал",
+    "description": "12 жилийн туршлагатай, эрүү нүүрний мэс заслын мэргэжилтэн",
+    "image": "/images/doctors/duk.png"
+  },
+  {
+    "id": 4,
+    "name": "С. Нарангэрэл",
+    "title": "Шүдний эмч",
+    "specialization": "Хүүхдийн шүд",
+    "description": "7 жилийн туршлагатай, хүүхдийн шүдний эмчилгээний мэргэжилтэн",
+    "image": "/images/doctors/duk.png"
+  }
+]
